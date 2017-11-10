@@ -1,6 +1,9 @@
 Welcome to the AAA-Relocated-CableLabs-Repos wiki!
 
 CableLabs has relocated a number of repositories previously held in GitHub to another Git system. All commit history, branch, and tag information is maintained in the new location. The following is a list of relocated projects and the URLs to their new repositories.
+
+Here's a link to important information
+
 *** CableLabs GitLab GROUP: DLNA-RUI ***
 
 gst-plugins-cablelabs-ruih: https://nougat.cablelabs.com/DLNA-RUI/gst-plugins-cablelabs-ruih
